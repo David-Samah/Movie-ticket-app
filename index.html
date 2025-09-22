@@ -1,11 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<meta content="viewport">
-<meta type="charset" content="width=device-width, initial-scale=1.0">
-
 <head>
-    <link href="/touch.css" rel="stylesheet">
-    
+    <meta charset = "UTF-8"/>
+<meta name = "viewport"  content = "width = device-width , initial-scale=1.0" />
+    <title>flatdango</title>
 </head>
+
+<body>
+    <div id="mains">
+
+        <ul id="films" class="film-list"></ul>
+
+            <div id="movie-details">
+
+                <img id="poster"  alt=" Poster"/>
+                <h2 id="title">Movie Title</h2>
+
+                    <p>Runtime:<span id="runtime"></span></p>
+                    <p>Showtime:<span id="showtime"></span></p>
+                    <p>Available Tickets: <span id="available-tickets"></span></p>
+                    <button id="buy-ticket">Buy Ticket</button>
+                
+            </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
 </html>
